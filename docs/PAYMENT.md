@@ -10,7 +10,7 @@
 
 | Pertanyaan | Jawaban |
 |---|---|
-| Gateway aktif sekarang | **Bayar.gg**, lewat `PAYMENT_PROVIDER` yang belum diset (default `bayargg`) |
+| Gateway aktif sekarang | **SumoPod** (`PAYMENT_PROVIDER` default sekarang `sumopod`; Bayar.gg tetap terdaftar sebagai fallback) |
 | Harga | Rp49.000 / 30 hari. **Rp1.000 kalau `TEST_PAYMENT_MODE=true`** — lihat §9, ini sedang aktif di produksi |
 | Ganti gateway | Tambah 1 file di `lib/payments/`, daftarkan di `lib/payments/index.ts`, set `PAYMENT_PROVIDER`. **`api/payment.ts` tidak perlu disentuh** |
 | Aturan keamanan inti | Status pembayaran **hanya** boleh datang dari `verifyCharge()`. Body webhook cuma boleh dipakai untuk mengambil ID |

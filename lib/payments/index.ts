@@ -14,8 +14,12 @@ export { bayarGgProvider } from './bayargg.js';
 export { manualProvider } from './manual.js';
 export { sumoPodProvider } from './sumopod.js';
 
-/** Used when PAYMENT_PROVIDER is unset — i.e. what production runs today. */
-export const DEFAULT_PAYMENT_PROVIDER = 'bayargg';
+/**
+ * Used when PAYMENT_PROVIDER is unset. SumoPod is the live managed gateway
+ * (its webhook token is the authenticity proof); Bayar.gg stays registered as
+ * a fallback provider but is no longer the default.
+ */
+export const DEFAULT_PAYMENT_PROVIDER = 'sumopod';
 
 /**
  * A provider reference id longer than this is not a reference, it is an attempt
